@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mccalendar",
+  "version": "${version}",
+  "name": "Minecraft Calendar",
+  "description": "A calendar, seasons and winter blizzards.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.mccalendar.CalendarMod"],
+    "client": ["com.mccalendar.client.CalendarClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
